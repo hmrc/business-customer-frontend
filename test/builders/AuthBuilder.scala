@@ -21,15 +21,11 @@ import org.mockito.ArgumentMatchers
 import org.mockito.Mockito.*
 import uk.gov.hmrc.auth.core.*
 import uk.gov.hmrc.auth.core.retrieve.{Credentials, ~}
-import uk.gov.hmrc.domain.*
 
 import scala.annotation.unused
 import scala.concurrent.Future
 
 object AuthBuilder {
-
-  val saUtr = new SaUtrGenerator().nextSaUtr
-  val nino = new Generator().nextNino
 
   type RetrievalType = Enrolments ~
     Option[AffinityGroup] ~
